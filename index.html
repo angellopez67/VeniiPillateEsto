@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Veni, pillate esto · Cómic de Cali</title>
+<meta name="description" content="Un cómic interactivo para conocer Cristo Rey, San Antonio, el Boulevard del Río y Pance en Cali.">
+<link href="https://fonts.googleapis.com/css2?family=Bangers&family=Permanent+Marker&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<nav><b>Veni, pillate esto</b><div>
+<a class="btn" href="historia.html">📜 Historia</a>
+<button class="btn" type="button" id="dialogos" aria-pressed="true">💬 Diálogos</button>
+<button class="btn" type="button" id="leer">📖 Modo leer</button>
+<button class="btn" type="button" id="tema">🌓 Tema</button></div></nav>
+<header class="hero"><h1>¡Veni,<br>pillate esto!</h1><p>Un cómic desde Cali, pa' Cali 🌴💃</p>
+<div class="quienes"><span class="chip s">🔵 Saby (gorra azul)</span><span class="chip l">🔴 Luppi (gorra roja)</span></div>
+<a class="btn rosa" href="#scenes">Ver las escenas</a>
+<svg class="skyline" viewBox="0 0 600 120" fill="currentColor" aria-hidden="true"><path d="M0 120V90l60-30 50 30 40-45 40 45 60-20 40 20V120Z"/><rect x="300" y="20" width="10" height="100"/><path d="M296 20 L305 0 L314 20Z"/><path d="M370 120V70h40v50M420 120V50l25-20 25 20v70M480 120V85h50v35"/></svg></header>
+<main id="scenes">
+<div class="tabs" role="group" aria-label="Elegir lugar">
+<button class="tab" type="button" data-f="todos" aria-pressed="true">Todos</button>
+<button class="tab" type="button" data-f="cristo" aria-pressed="false">Cristo Rey</button>
+<button class="tab" type="button" data-f="antonio" aria-pressed="false">San Antonio</button>
+<button class="tab" type="button" data-f="bulevar" aria-pressed="false">Boulevard del Río</button>
+<button class="tab" type="button" data-f="pance" aria-pressed="false">Río Pance</button></div>
+<div id="escenas"></div>
+<div class="acciones"><button class="btn rosa" type="button" id="agregar">➕ Agregar escena</button><button class="btn" type="button" id="borrar">🗑 Borrar las que agregué</button></div></main>
+<dialog id="ampliada" aria-label="Escena ampliada"></dialog>
+<dialog id="nueva"><form class="nueva" id="formNueva"><h3>Nueva escena</h3>
+<select name="s" aria-label="Lugar"><option value="cristo">Cristo Rey</option><option value="antonio">San Antonio</option><option value="bulevar">Boulevard del Río</option><option value="pance">Río Pance</option></select>
+<input type="file" name="img" accept="image/*" required aria-label="Imagen de la escena">
+<input name="sa" placeholder="Lo que dice Saby (gorra azul)" required><input name="lu" placeholder="Lo que dice Luppi (gorra roja)" required>
+<div class="ctrl"><button class="btn" type="submit">Guardar escena</button><button class="btn" type="button" id="cancelar">Cancelar</button></div></form></dialog>
+<footer>Veni pillate esto · Hecho en Cali</footer><script src="script.js"></script></body></html>
